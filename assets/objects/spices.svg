@@ -1,0 +1,29 @@
+<svg width="640" height="760" viewBox="0 0 640 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="spiceBase" x1="174" y1="248" x2="477" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FAD19B"/>
+      <stop offset="1" stop-color="#7C3514"/>
+    </linearGradient>
+    <filter id="spiceShadow" x="72" y="162" width="496" height="526" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="24" stdDeviation="26" flood-color="#02040C" flood-opacity="0.42"/>
+    </filter>
+  </defs>
+  <g filter="url(#spiceShadow)">
+    <path d="M202 520C202 474.578 238.824 437.754 284.246 437.754H357.754C403.176 437.754 440 474.578 440 520V561C440 584.748 420.748 604 397 604H245C221.252 604 202 584.748 202 561V520Z" fill="#533124"/>
+    <ellipse cx="320" cy="470" rx="164" ry="64" fill="#3D211A"/>
+    <path d="M162 454C162 398.772 206.772 354 262 354H378C433.228 354 478 398.772 478 454V458H162V454Z" fill="url(#spiceBase)"/>
+    <path d="M144 432C174 386 218 358 276 348C314 342 350.667 346 386 360C432 378 464.667 402 484 432C454 440.667 423 447.333 391 452C359 456.667 322.667 459 282 459C241.333 459 195.333 450 144 432Z" fill="#B95E2F"/>
+    <path d="M165 432C218.333 421.333 272.333 416 327 416C381.667 416 434 421.333 484 432" stroke="#F2BF80" stroke-width="10" stroke-linecap="round"/>
+    <path d="M204 388L430 514" stroke="#7C3E18" stroke-width="18" stroke-linecap="round"/>
+    <path d="M424 344L232 520" stroke="#613012" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="222" cy="392" r="54" fill="#E08B2B"/>
+    <circle cx="286" cy="334" r="48" fill="#F5B33E"/>
+    <circle cx="362" cy="390" r="58" fill="#C76323"/>
+    <circle cx="408" cy="470" r="44" fill="#8F4621"/>
+    <circle cx="268" cy="464" r="40" fill="#93401B"/>
+    <circle cx="340" cy="464" r="24" fill="#C9A464"/>
+    <circle cx="382" cy="330" r="18" fill="#D86B31"/>
+    <circle cx="230" cy="462" r="14" fill="#D06A30"/>
+    <circle cx="454" cy="420" r="12" fill="#D06A30"/>
+  </g>
+</svg>
